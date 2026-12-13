@@ -1,0 +1,51 @@
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#0f1113);--card:light-dark(#fff,#1a1d20);--ink:light-dark(#15171a,#f1f1ef);--soft:light-dark(#5b6067,#aab0b6);--red:#c8102e;--sun:#ffb300;--line:light-dark(#e2e2e0,#2b2f33)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Noto Sans Telugu",Inter,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.mast{background:var(--red);color:#fff}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-block:12px;flex-wrap:wrap}
+.logo{font:400 34px/1 Ramabhadra,sans-serif;text-decoration:none;color:#fff}
+.logo small{display:block;font:600 12px Inter,sans-serif;opacity:.85;margin-top:5px}
+.live{display:flex;align-items:center;gap:8px;font:800 13px Inter,sans-serif}
+.dot{width:10px;height:10px;border-radius:50%;background:#fff;animation:p 1.4s infinite}
+@keyframes p{50%{opacity:.25}}
+.tick{background:#15171a;color:#fff;overflow:hidden;white-space:nowrap}
+.tick .wrap{display:flex;gap:12px;padding-block:8px;align-items:center}
+.tick b{background:var(--sun);color:#15171a;padding:2px 10px;border-radius:4px;font:800 13px Inter,sans-serif;flex:none}
+.tick div{overflow:hidden;flex:1}
+.tick span{display:inline-block;padding-left:100%;animation:m 40s linear infinite}
+@keyframes m{to{transform:translateX(-100%)}}
+nav.tabs{display:flex;gap:8px;overflow-x:auto;padding-block:14px}
+nav.tabs a{flex:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 16px;text-decoration:none;font-weight:600}
+nav.tabs a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+h1.page{font:400 30px Ramabhadra,sans-serif;margin:6px 0 14px}
+.lead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-bottom:18px}
+.card{background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;text-decoration:none}
+.card:hover h2,.card:hover h3{text-decoration:underline}
+.art{aspect-ratio:16/9;display:grid;place-items:center;color:#fff;font:400 clamp(24px,4vw,42px)/1.1 Ramabhadra,sans-serif;padding:16px;text-align:center}
+.card .t{padding:14px 16px 18px}
+.cat{font:800 12px Inter,"Noto Sans Telugu",sans-serif;color:var(--red)}
+.card h2{font:400 clamp(24px,3.2vw,34px)/1.25 Ramabhadra,sans-serif;margin:6px 0}
+.card h3{font-size:18px;line-height:1.4;margin:6px 0}
+.card p{margin:0;color:var(--soft);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.meta{font:13px Inter,sans-serif;color:var(--soft);margin-top:8px}
+.side{display:grid;gap:12px;align-content:start}
+.side .card{flex-direction:row}
+.side .art{aspect-ratio:1;width:110px;flex:none;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px;padding-bottom:34px}
+article.full{background:var(--card);border-radius:18px;overflow:hidden;max-width:780px;margin:0 auto 34px;border:1px solid var(--line)}
+article.full .in{padding:20px 22px 26px}
+article.full h1{font:400 clamp(26px,4vw,40px)/1.25 Ramabhadra,sans-serif;margin:8px 0}
+.body{white-space:pre-wrap;font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font:700 15px Inter,"Noto Sans Telugu",sans-serif;text-decoration:none;border:1px solid var(--line)}
+.wa{background:#1fa855;color:#fff;border:0}
+.ad{background:var(--sun);color:#15171a;border-radius:16px;padding:18px 20px;margin-bottom:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.ad b{font:400 22px Ramabhadra,sans-serif}
+footer{background:#15171a;color:#ddd;padding:24px 0;font:14px Inter,sans-serif}
+footer b{font:400 24px Ramabhadra,sans-serif;color:#fff}
+footer a{color:var(--sun)}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
